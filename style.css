@@ -1,0 +1,9 @@
+
+body{font-family:Arial,sans-serif;background:#0a0a0f;color:white;margin:0}
+header{display:flex;justify-content:space-between;padding:20px;background:#111}
+.logo{color:#a855f7;font-weight:bold}
+.hero{text-align:center;padding:80px 20px}
+.tools{padding:40px}
+.card{max-width:600px;margin:auto;background:#151520;padding:20px;border-radius:12px}
+input,button{width:100%;padding:12px;margin-top:10px}
+#output{margin-top:10px;background:#0f0f15;padding:10px;border-radius:8px}
